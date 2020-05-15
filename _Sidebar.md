@@ -1,6 +1,6 @@
 ## DeviceHelper  
-- [getPUIVersion](https://github.com/picoxr/AndroidHelper/wiki)  
-- [getDeviceType](https://github.com/picoxr/AndroidHelper/wiki)  
+- [getPUIVersion](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#string-getpuiversion):Get PUI version of device.   
+- [getDeviceType](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#string-getdevicetype)  
 - [getSN](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#string-getsn)   
 - [silentInstall](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#void-silentinstallstring-apkpath-string-packagename)     
 - [silentUninstall](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#void-silentuninstallstring-packagename)     
