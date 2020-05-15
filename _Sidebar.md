@@ -1,43 +1,43 @@
-**DeviceHelper**  
-getPUIVersion  
-getDeviceType  
-getSN  
-silentInstall  
-silentUninstall  
-killApp  
-launch  
-goToApp  
-startVRShell  
-getAppsString  
-registerHomeReceiver  
-unregisterHomeReceiver
-openRecenterApp
-installApp
-**StorageHelper**
-getStorageFreeSize
-getStorageTotalSize
-updateFile
-getSDCardPath
-**BlueToothHelper**
-registerBlueToothReceiver
-unregisterBlueToothReceiver
-getContentDevice
-getBlueToothMac
-**WifiHelper**
-registerWifiReceiver
-unregisterWifiReceiver
-getConnectedWifiSSID
-getWifiMac
-getWifiIpAddress
-connectWifi
-connectWifiWithStaticIP
-**PowerManagerHelper**
-androidLockScreen
-androidUnLockScreen
-acquireWakeLock
-acquireWakeLock(timeout)
-releaseWakeLock
-setPropSleep
-setPropScreenOff
-androidShutDown
-androidReBoot
+## DeviceHelper  
+- getPUIVersion  
+- getDeviceType  
+- getSN  
+- silentInstall  
+- silentUninstall  
+- killApp  
+- launch  
+- goToApp  
+- startVRShell  
+- getAppsString  
+- registerHomeReceiver  
+- unregisterHomeReceiver
+- openRecenterApp
+- installApp
+## StorageHelper
+- getStorageFreeSize
+- getStorageTotalSize
+- updateFile
+- getSDCardPath
+## BlueToothHelper
+- registerBlueToothReceiver
+- unregisterBlueToothReceiver
+- getContentDevice
+- getBlueToothMac
+## WifiHelper
+- registerWifiReceiver
+- unregisterWifiReceiver
+- getConnectedWifiSSID
+- getWifiMac
+- getWifiIpAddress
+- connectWifi
+- connectWifiWithStaticIP
+## PowerManagerHelper
+- androidLockScreen
+- androidUnLockScreen
+- acquireWakeLock
+- acquireWakeLock(timeout)
+- releaseWakeLock
+- setPropSleep
+- setPropScreenOff
+- androidShutDown
+- androidReBoot
