@@ -26,8 +26,8 @@ Sets Screen Off Timeout.
 **parameter:**  
 time: timeout duration in seconds.    
 
-### void androidShutDown()  
-Shutdown the system.        
+### void androidShutDown()🔴  
+Shutdown the device.        
 
-### void androidReBoot()  
-Reboot the system.     
+### void androidReBoot()🔴  
+Reboot the device.     
