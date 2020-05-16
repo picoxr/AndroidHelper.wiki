@@ -1,14 +1,17 @@
 ### void registerBlueToothReceiver()  
 Register the receiver for bluetooth status broadcast.    
 
+-----
 ### void unregisterBlueToothReceiver()  
 Log out the receiver for bluetooth status broadcast.       
 
+-----
 ### String getContentDevice()  
 Get the name of connected bluetooth device.         
 **return:**  
 name of connected bluetooth.   
 
+-----
 ### String getBlueToothMac()🔴 
 Get MAC address of connected bluetooth.            
 **return:**  
