@@ -80,3 +80,5 @@ Unlike ``silentInstall`` interface, ``installApp`` will call up Android installa
 Click "Install" button to complete the installation.    
 **parameter:**  
 apkpath: the path of the APK you want to install.   
+
+-----
