@@ -16,3 +16,5 @@ name of connected bluetooth.
 Get MAC address of connected bluetooth.            
 **return:**  
 bluetooth MAC address, e.g. 22:22:86:2A:22:E7  
+
+-----
