@@ -39,3 +39,5 @@ password: password of Wi-Fi to be connected;
 ip: customized static IP;
 gateway: customized gateway;
 dns: customized dns.  
+
+-----
