@@ -33,7 +33,7 @@ null
 **return:**  
 Wi-Fi IP address, e.g. 192.168.0.100  
 
-### void connectWifi(String ssid,String password)  
+### void connectWifi(String ssid,String password)🔴  
 Connect to Wi-Fi.          
 **parameter:**  
 ssid: SSID of Wi-Fi to be connected;
