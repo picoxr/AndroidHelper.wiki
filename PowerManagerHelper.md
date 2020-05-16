@@ -1,5 +1,5 @@
 ### void androidLockScreen()  
-Lock the screen.          
+Lock the screen. You need to modify main activity in AndroidManifest.xml to ``com.picovr.androidhelper.MainActivity``   
 **parameter:**  
 null    
 **return:**  
