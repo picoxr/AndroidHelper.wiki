@@ -1,4 +1,3 @@
-------
 ### Float getStorageFreeSize()
 The remaining storage space inside the device.        
 **return:**       
