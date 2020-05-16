@@ -1,3 +1,4 @@
+------
 ### Float getStorageFreeSize()
 The remaining storage space inside the device.        
 **return:**       
@@ -20,3 +21,5 @@ filePath: the path of file you need to update.
 Get SD card path.    
 **return:**  
 The path of SD card.
+
+------
