@@ -13,24 +13,24 @@ Get serial number of device.
 **return:**  
 Serial number, e.g. PA7940MGD4120145B.
 
-### void silentInstall(String apkpath, String packagename)
-Install the application without user interaction.
+### void silentInstall(String apkpath, String packagename)🔴
+Install the application without user interaction.    
 **parameter:**    
 apkpath: the path of the APK you want to install;    
 packagename: the package name of your current application, not the package name of the application being installed.        
 
-### void silentUninstall(String packagename)
-Uninstall the application without user interaction.
+### void silentUninstall(String packagename)🔴
+Uninstall the application without user interaction.    
 **parameter:**  
 packagename: package name of the application you want to uninstall.
 
 ### void killApp(String packagename)
-Kill the application.
+Kill the application.    
 **parameter:**  
 packagename: package name of the application you want to kill.    
 
 ### void launch(String filePath)
-Call WebVR browser to open the file 
+Call WebVR browser to open the link in the file.    
 **parameter:**  
 filePath: the config file path.    
 
@@ -40,8 +40,8 @@ Start an application.
 packagename: package name of the application you want to open.    
 
 ### void startVRShell(Int way, String args)
-Launch Android 2D application.
-2D applications that are launched using this interface have higher resolution than 2D applications that are normally launched, and can also use VR input methods.
+Launch Android 2D application.   
+2D applications that are launched using this interface have higher resolution than 2D applications that are normally launched, and can also use VR input methods.   
 **parameter:**  
 way=0, laungh with ComponentName, args is an array of length 2 consisting of PackageName and ClassName;
 way=1, launch with PackageName, args is an array of length 1 consisting of PackageName;
@@ -63,7 +63,7 @@ Adjust startup calibration application.
 
 ### void installApp(String apkPath)  
 Install the application. 
-Unlike silentInstall interface, installApp will call up Android installation interface. 
-Click "Install" button to complete the installation.
+Unlike ``silentInstall`` interface, ``installApp`` will call up Android installation UI,
+Click "Install" button to complete the installation.    
 **parameter:**  
 apkpath: the path of the APK you want to install.   
