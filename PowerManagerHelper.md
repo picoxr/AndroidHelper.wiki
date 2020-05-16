@@ -1,33 +1,43 @@
 ### void androidLockScreen()  
-Lock the screen. You need to modify main activity in AndroidManifest.xml to ``com.picovr.androidhelper.MainActivity``.   
+Lock the screen. You need to modify main activity in AndroidManifest.xml to ``com.picovr.androidhelper.MainActivity``.  
 
+-----  
 ### void androidUnLockScreen()  
 Unlock the screen.    
 
+-----  
 ### void acquireWakeLock()  
 Request a WakeLock. This function will prevent the device to sleep until ``releaseWakeLock()`` Called.  
 [PowerManager.WakeLock | Android Developers](https://developer.android.com/reference/android/os/PowerManager.WakeLock?hl=en)
 
+-----  
 ### void acquireWakeLock(Long timeout)  
 Request a WakeLock, unlock automatically after timeout.          
 **parameter:**  
 timeout: the allowed maximal time for device to stay on.    
 
+-----  
 ### void releaseWakeLock()  
 Deactivate WakeLock.     
 
+-----  
 ### void setPropSleep(String time)  
 Sets system sleep timeout.          
 **parameter:**  
 time: timeout duration in seconds.    
 
+-----  
 ### void setPropScreenOff(String time)  
 Sets Screen Off Timeout.          
 **parameter:**  
 time: timeout duration in seconds.    
 
+-----  
 ### void androidShutDown()🔴  
 Shutdown the device.        
 
+-----  
 ### void androidReBoot()🔴  
 Reboot the device.     
+
+-----  
