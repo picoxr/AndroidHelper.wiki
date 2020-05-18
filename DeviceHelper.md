@@ -29,13 +29,13 @@ Uninstall the application without user interaction.
 packagename: package name of the application you want to uninstall.
 
 -----
-### void killApp(String packagename)
+### void killApp(String packagename) (*)
 Kill the application.    
 **parameter:**  
 packagename: package name of the application you want to kill.    
 
 -----
-### void launch(String filePath)
+### void launch(String filePath) (*)
 Call WebVR browser to open the link in the file.    
 **parameter:**  
 filePath: the config file path.    
