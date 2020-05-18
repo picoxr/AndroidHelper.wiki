@@ -33,11 +33,11 @@ Sets Screen Off Timeout.
 time: timeout duration in seconds.    
 
 -----  
-### void androidShutDown()🔴  
+### void androidShutDown() (*)  
 Shutdown the device.        
 
 -----  
-### void androidReBoot()🔴  
+### void androidReBoot() (*)  
 Reboot the device.     
 
 -----  
