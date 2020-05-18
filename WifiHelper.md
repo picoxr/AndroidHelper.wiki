@@ -1,19 +1,19 @@
 ### void registerWifiReceiver()  
-Register the receiver for Wi-Fi status broadcast.    
+Register the receiver of Wi-Fi status broadcast.    
 
 -----
 ### void unregisterWifiReceiver()  
-Log out the receiver for Wi-Fi status broadcast.
+Unregister the receiver of Wi-Fi status broadcast.
 
 -----
 ### String getConnectedWifiSSID()  
-View the name of Wi-Fi connection.          
+Get the name of Wi-Fi connection.          
 **return:**  
 Name of connected Wi-Fi, e.g. zi1024  
 
 -----
 ### String getWifiMac()  
-Get MAC address of connected Wi-Fi.          
+Get the MAC address of connected Wi-Fi.          
 **return:**  
 Wi-Fi MAC address, e.g. 0a:22:86:2A:22:E7  
 
