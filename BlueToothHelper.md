@@ -12,7 +12,7 @@ Get the name of connected bluetooth device.
 name of connected bluetooth.   
 
 -----
-### String getBlueToothMac()🔴 
+### String getBlueToothMac() (*) 
 Get MAC address of connected bluetooth.            
 **return:**  
 bluetooth MAC address, e.g. 22:22:86:2A:22:E7  
