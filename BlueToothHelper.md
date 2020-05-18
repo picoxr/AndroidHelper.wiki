@@ -3,7 +3,7 @@ Register the receiver for bluetooth status broadcast.
 
 -----
 ### void unregisterBlueToothReceiver()  
-Log out the receiver for bluetooth status broadcast.       
+Unregister the receiver for bluetooth status broadcast.       
 
 -----
 ### String getContentDevice()  
