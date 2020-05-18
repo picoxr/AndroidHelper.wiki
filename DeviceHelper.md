@@ -16,14 +16,14 @@ Get serial number of device.
 Serial number, e.g. PA7940MGD4120145B.
 
 -----
-### void silentInstall(String apkpath, String packagename)🔴
+### void silentInstall(String apkpath, String packagename) (*)   
 Install the application without user interaction.    
 **parameter:**    
 apkpath: the path of the APK you want to install;    
 packagename: the package name of your current application, not the package name of the application being installed.        
 
 -----
-### void silentUninstall(String packagename)🔴
+### void silentUninstall(String packagename) (*)
 Uninstall the application without user interaction.    
 **parameter:**  
 packagename: package name of the application you want to uninstall.
