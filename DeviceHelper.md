@@ -47,13 +47,13 @@ Start an application.
 packagename: package name of the application you want to open.    
 
 -----
-### void startVRShell(Int way, String args)
+### void startVRShell(Int way, String[] args)
 Launch Android 2D application.   
 2D applications that are launched using this interface have higher resolution than 2D applications that are normally launched, and can also use VR input methods.   
 **parameter:**  
-way=0, laungh with ComponentName, args is an array of length 2 consisting of PackageName and ClassName;
-way=1, launch with PackageName, args is an array of length 1 consisting of PackageName;
-way=2, launch with Action, args is an array of length 1 consisting of Action.    
+way=0, laungh with ComponentName, args is an array of length 2 consisting of PackageName and ClassName;        
+way=1, launch with PackageName, args is an array of length 1 consisting of PackageName;   
+way=2, launch with Action, args is an array of length 1 consisting of Action.           
 
 -----
 ### String getAppsString()  
