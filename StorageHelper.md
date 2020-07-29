@@ -17,8 +17,8 @@ filePath: the path of file you need to update.
 
 ------
 ### String getSDCardPath()  
-Get SD card path.    
+Get external SD card path. e.g., "storage/3263-3533".
 **return:**  
-The path of SD card.
+The path of the SD card.
 
 ------
