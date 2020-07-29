@@ -62,7 +62,7 @@ link: the link to open.
 
 -----  
 ### void launchBrowserWithLinkInFile(int browser, String filePath)  
-Call WebVR browser to open the link in the file.  
+Call specified browser to open the link in the file.  
 **parameter:**  
 browser:  
 0: PUI built-in browser.  
