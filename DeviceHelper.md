@@ -27,6 +27,22 @@ packagename: the package name of your current application, not the package name 
 Uninstall the application without user interaction.    
 **parameter:**  
 packagename: package name of the application you want to uninstall.
+```
+Use callback for silentInstall and silentUninstall:
+1. Create a game object in your scene named "installer".
+2. Mount a script on the "installer" object.
+3. Write two functions in the script:
+   public void InstallCallback (string s){
+      //This function will be invoked after the installation completed.
+      //s equals "success" if installation success.
+      //s contains failed reason if the installation failed.
+   }
+   public void UninstallCallback (string s){
+      //This function will be invoked after the uninstallation completed.
+      //s equals "1" if uninstallation success.
+      //s equals "-1" if uninstallation failed.
+   }
+```
 
 -----
 ### void killApp(String packagename) (*)
