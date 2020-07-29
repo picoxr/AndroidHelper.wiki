@@ -113,7 +113,7 @@ apkpath: the path of the APK you want to install.
 
 -----
 ### boolean setSystemProp(String key, String value)
-Set specified system property.
+Set specified system property.    
 **parameter:**
 key: The key of property.    
 value: The attribute for this property.  
@@ -125,6 +125,6 @@ Return true if set it successfully, return false otherwise.
 Get specific system property.  
 **parameter:**  
 key: The key of property.  
-defaultValue: The value to return if get the prop failed.
+defaultValue: The value to return if get the prop failed.    
 **return:**  
 The value of the specified key.  
