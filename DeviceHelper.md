@@ -89,7 +89,7 @@ way=2, launch with Action, args is an array of length 1 consisting of Action.
 ### String getAppList()  
 Get a list of installed applications in JSON format.           
 **return:**  
-List of installed applications. 
+List of installed applications. See [return sample](https://github.com/picoxr/AndroidHelper/blob/master/getAppList_return_sample.txt).
 
 -----
 ### void registerHomeReceiver()  
