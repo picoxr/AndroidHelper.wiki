@@ -32,7 +32,7 @@ packagename: package name of the application you want to uninstall.
 ### void killApp(String packagename) (*)
 Kill the application.    
 **parameter:**  
-packagename: package name of the application you want to kill.    
+packagename: package name of the application to kill.    
 
 -----  
 ### void launchBrowser(int browser, String link)  
