@@ -13,7 +13,9 @@
 - [registerHomeReceiver](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#void-registerhomereceiver)     
 - [unregisterHomeReceiver](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#void-unregisterhomereceiver)   
 - [openRecenterApp](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#void-openrecenterapp)   
-- [installApp](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#void-openrecenterapp)   
+- [installApp](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#void-openrecenterapp) 
+- [setSystemProp](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#boolean-setsystempropstring-key-string-value)    
+- [getSystemProp](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#string-getsystempropstring-key-string-defaultvalue)     
 ## StorageHelper
 - [getStorageFreeSize](https://github.com/picoxr/AndroidHelper/wiki/StorageHelper#float-getstoragefreesize)   
 - [getStorageTotalSize](https://github.com/picoxr/AndroidHelper/wiki/StorageHelper#float-getstoragetotalsize)    
