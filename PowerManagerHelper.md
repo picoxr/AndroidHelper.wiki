@@ -22,7 +22,7 @@ Deactivate WakeLock.
 
 -----  
 ### void setPropSleep(String time)  
-Sets system sleep timeout.          
+Sets system sleep timeout. The sleep timeout must longer than screen off timeout.             
 **parameter:**  
 time: timeout duration in seconds.    
 
