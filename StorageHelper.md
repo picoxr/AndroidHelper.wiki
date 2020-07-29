@@ -1,10 +1,10 @@
-### Float getStorageFreeSize()
+### float getStorageFreeSize()
 The remaining storage space inside the device.        
 **return:**       
 Size of remaining space, e.g. 16384   
 
 ------
-### Float getStorageTotalSize()
+### float getStorageTotalSize()
 Total storage space inside the device.       
 **return:**       
 Total space size, e.g. 6114 
