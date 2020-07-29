@@ -34,11 +34,23 @@ Kill the application.
 **parameter:**  
 packagename: package name of the application you want to kill.    
 
------
-### void launch(String filePath) (*)
-Call WebVR browser to open the link in the file.    
+-----  
+### void launchBrowser(int browser, String link)  
+Call specified browser to open the link.  
 **parameter:**  
-filePath: the config file path.    
+browser: 0: PUI built-in browser.  
+         1: WebVR browser.  
+         2: Firefox VR browser.  
+link: the link to open.  
+
+-----  
+### void launchBrowserWithLinkInFile(int browser, String filePath)  
+Call WebVR browser to open the link in the file.  
+**parameter:**  
+browser: 0: PUI built-in browser.  
+         1: WebVR browser.  
+         2: Firefox VR browser.  
+filePath: the config file path.  
 
 -----
 ### void goToApp(String packagename)
@@ -56,10 +68,10 @@ way=1, launch with PackageName, args is an array of length 1 consisting of Packa
 way=2, launch with Action, args is an array of length 1 consisting of Action.           
 
 -----
-### String getAppsString()  
-Get a name list of installed applications.         
+### String getAppList()  
+Get a list of installed applications in JSON format.           
 **return:**  
-Name list of installed applications. 
+List of installed applications. 
 
 -----
 ### void registerHomeReceiver()  
@@ -82,3 +94,19 @@ Click "Install" button to complete the installation.
 apkpath: the path of the APK you want to install.   
 
 -----
+### boolean setSystemProp(String key, String value)
+Set specified system property.
+**parameter:**
+key: The key of property.    
+value: The attribute for this property.  
+**return:**  
+Return true if set it successfully, return false otherwise.
+
+-----
+### String getSystemProp(String key, String defaultValue)
+Get specific system property.  
+**parameter:**  
+key: The key of property.  
+defaultValue: The value to return if get the prop failed.
+**return:**  
+The value of the specified key.  
