@@ -39,8 +39,8 @@ packagename: package name of the application you want to kill.
 Call specified browser to open the link.  
 **parameter:**  
 browser: 0: PUI built-in browser.  
-         1: WebVR browser.  
-         2: Firefox VR browser.  
+&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp1: WebVR browser.  
+&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp2: Firefox VR browser.  
 link: the link to open.  
 
 -----  
