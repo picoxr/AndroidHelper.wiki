@@ -38,18 +38,20 @@ packagename: package name of the application you want to kill.
 ### void launchBrowser(int browser, String link)  
 Call specified browser to open the link.  
 **parameter:**  
-browser: 0: PUI built-in browser.  
-&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp1: WebVR browser.  
-&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp2: Firefox VR browser.  
+browser:   
+0: PUI built-in browser.  
+1: WebVR browser.  
+2: Firefox VR browser.  
 link: the link to open.  
 
 -----  
 ### void launchBrowserWithLinkInFile(int browser, String filePath)  
 Call WebVR browser to open the link in the file.  
 **parameter:**  
-browser: 0: PUI built-in browser.  
-         1: WebVR browser.  
-         2: Firefox VR browser.  
+browser:  
+0: PUI built-in browser.  
+1: WebVR browser.  
+2: Firefox VR browser.  
 filePath: the config file path.  
 
 -----
@@ -63,7 +65,7 @@ packagename: package name of the application you want to open.
 Launch Android 2D application.   
 2D applications that are launched using this interface have higher resolution than 2D applications that are normally launched, and can also use VR input methods.   
 **parameter:**  
-way=0, laungh with ComponentName, args is an array of length 2 consisting of PackageName and ClassName;        
+way=0, launch with ComponentName, args is an array of length 2 consisting of PackageName and ClassName;        
 way=1, launch with PackageName, args is an array of length 1 consisting of PackageName;   
 way=2, launch with Action, args is an array of length 1 consisting of Action.           
 
