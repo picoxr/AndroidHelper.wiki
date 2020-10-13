@@ -113,7 +113,7 @@ apkpath: the path of the APK you want to install.
 
 -----
 ### boolean setSystemProp(String key, String value)
-Set specified system property.    
+Set specified system property. Available system properties can be found [here](https://sdk.picovr.com/docs/ADBCommand/chapter_two.html#modify-system-attribute).    
 **parameter:**    
 key: The key of property.    
 value: The attribute for this property.  
@@ -122,7 +122,7 @@ Return true if set it successfully, return false otherwise.
 
 -----
 ### String getSystemProp(String key, String defaultValue)
-Get specific system property.  
+Get specific system property. Available system properties can be found [here](https://sdk.picovr.com/docs/ADBCommand/chapter_two.html#modify-system-attribute).    
 **parameter:**    
 key: The key of property.  
 defaultValue: The value to return if get the prop failed.    
