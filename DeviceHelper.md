@@ -1,32 +1,32 @@
 ### String getPUIVersion()
-Get PUI version of device.        
-**return:**       
+Get PUI version of the device.        
+**Returns:**       
 PUI version, e.g. 3.4.0.
 
 -----
 ### String getDeviceType()
-Get type of device.     
-**return:**  
-Device type, e.g. Pico G2.
+Get type of the device.     
+**Returns:**  
+the device type, e.g. Pico G2.
 
 -----
 ### String getSN()
-Get serial number of device.       
-**return:**  
-Serial number, e.g. PA7940MGD4120145B.
+Get serial number of the device.       
+**Returns:**  
+the serial number, e.g. PA7940MGD4120145B.
 
 -----
 ### void silentInstall(String apkpath, String packagename) (*)   
 Install the application without user interaction.    
-**parameter:**    
-apkpath: the path of the APK you want to install;    
-packagename: the package name of your current application, not the package name of the application being installed.        
+**Parameters:**    
+apkpath - the path of the APK you want to install;    
+packagename - the package name of your current application, not the package name of the application being installed.        
 
 -----
 ### void silentUninstall(String packagename) (*)
 Uninstall the application without user interaction.    
-**parameter:**  
-packagename: package name of the application you want to uninstall.
+**Parameters:**  
+packagename - package name of the application you want to uninstall.
 ```
 Use callback for silentInstall and silentUninstall:
 1. Create a game object in your scene named "installer".
@@ -47,40 +47,40 @@ Use callback for silentInstall and silentUninstall:
 -----
 ### void killApp(String packagename) (*)
 Kill the application.    
-**parameter:**  
-packagename: package name of the application to kill.    
+**Parameters:**  
+packagename - package name of the application to kill.    
 
 -----  
 ### void launchBrowser(int browser, String link)  
 Call specified browser to open the link.  
-**parameter:**  
-browser:   
+**Parameters:**  
+browser -       
 0: PUI built-in browser.  
 1: WebVR browser.  
 2: Firefox VR browser.  
-link: the link to open.  
+link - the link to open.  
 
 -----  
 ### void launchBrowserWithLinkInFile(int browser, String filePath)  
 Call specified browser to open the link in the file.  
-**parameter:**  
-browser:  
+**Parameters:**  
+browser -    
 0: PUI built-in browser.  
 1: WebVR browser.  
 2: Firefox VR browser.  
-filePath: the config file path.  
+filePath - the config file path.  
 
 -----
 ### void goToApp(String packagename)
 Start an application.    
-**parameter:**  
-packagename: package name of the application you want to open.    
+**Parameters:**  
+packagename - package name of the application you want to open.    
 
 -----
 ### void startVRShell(Int way, String[] args)
 Launch Android 2D application.   
 2D applications that are launched using this interface have higher resolution than 2D applications that are normally launched, and can also use VR input methods.   
-**parameter:**  
+**Parameters:**  
 way=0, launch with ComponentName, args is an array of length 2 consisting of PackageName and ClassName;        
 way=1, launch with PackageName, args is an array of length 1 consisting of PackageName;   
 way=2, launch with Action, args is an array of length 1 consisting of Action.    
@@ -91,8 +91,8 @@ Open controller setting
 -----
 ### String getAppList()  
 Get a list of installed applications in JSON format.           
-**return:**  
-List of installed applications. See [return sample](https://github.com/picoxr/AndroidHelper/blob/master/getAppList_return_sample.txt).
+**Returns:**  
+list of installed applications. See [return sample](https://github.com/picoxr/AndroidHelper/blob/master/getAppList_return_sample.txt).
 
 -----
 ### void registerHomeReceiver()  
@@ -111,23 +111,23 @@ Adjust startup calibration application.
 Install the application. 
 Unlike ``silentInstall`` interface, ``installApp`` will call up Android installation UI,
 Click "Install" button to complete the installation.    
-**parameter:**  
-apkpath: the path of the APK you want to install.   
+**Parameters:**  
+apkpath - the path of the APK you want to install.   
 
 -----
 ### boolean setSystemProp(String key, String value)
 Set specified system property. Available system properties can be found [here](https://sdk.picovr.com/docs/ADBCommand/chapter_two.html#modify-system-attribute).    
-**parameter:**    
-key: The key of property.    
-value: The attribute for this property.  
-**return:**  
-Return true if set it successfully, return false otherwise.
+**Parameters:**    
+key - the key of property.    
+value - the attribute for this property.  
+**Returns:**  
+return true if set it successfully, return false otherwise.
 
 -----
 ### String getSystemProp(String key, String defaultValue)
 Get specific system property. Available system properties can be found [here](https://sdk.picovr.com/docs/ADBCommand/chapter_two.html#modify-system-attribute).    
-**parameter:**    
-key: The key of property.  
-defaultValue: The value to return if get the prop failed.    
-**return:**  
-The value of the specified key.  
+**Parameters:**    
+key - The key of property.  
+defaultValue - The value to return if get the prop failed.    
+**Returns:**  
+the value of the specified key.  
