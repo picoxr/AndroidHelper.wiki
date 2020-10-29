@@ -83,7 +83,10 @@ Launch Android 2D application.
 **parameter:**  
 way=0, launch with ComponentName, args is an array of length 2 consisting of PackageName and ClassName;        
 way=1, launch with PackageName, args is an array of length 1 consisting of PackageName;   
-way=2, launch with Action, args is an array of length 1 consisting of Action.           
+way=2, launch with Action, args is an array of length 1 consisting of Action.    
+**sample:**    
+Open controller setting     
+``deviceHelper.Call("startVRShell", 2, new string[] { "pui.settings.action.CONTROLLER_SETTINGS" });``      
 
 -----
 ### String getAppList()  
