@@ -2,7 +2,7 @@
 Lock the screen. You need to modify main activity in AndroidManifest.xml to ``com.picovr.androidhelper.MainActivity``.  
 
 -----  
-### void androidUnLockScreen()  
+### void androidUnlockScreen()  
 Unlock the screen.    
 
 -----  
