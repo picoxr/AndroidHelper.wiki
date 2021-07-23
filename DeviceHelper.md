@@ -45,10 +45,10 @@ Use callback for silentInstall and silentUninstall:
 ```
 
 -----
-### void killApp(String packagename)
+### void killApp(Context context, String pkgName)
 Kill the application.    
 **Parameters:**  
-packagename - package name of the application to kill.    
+pkgName - package name of the application to kill.    
 
 -----  
 ### void launchBrowser(int browser, String link)  
