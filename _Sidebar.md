@@ -4,7 +4,7 @@
 - [getSN](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#string-getsn)   
 - [silentInstall (*)](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#void-silentinstallstring-apkpath-string-packagename)     
 - [silentUninstall (*)](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#void-silentuninstallstring-packagename)     
-- [killApp (*)](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#void-killappstring-packagename)     
+- [killApp](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#void-killappstring-packagename)     
 - [launchBrowser](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#void-launchbrowserint-browser-string-link)     
 - [launchBrowserWithLinkInFile](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#void-launchbrowserwithlinkinfileint-browser-string-filepath)     
 - [goToApp](https://github.com/picoxr/AndroidHelper/wiki/DeviceHelper#void-gotoappstring-packagename)     
