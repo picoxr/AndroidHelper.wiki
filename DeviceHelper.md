@@ -45,7 +45,7 @@ Use callback for silentInstall and silentUninstall:
 ```
 
 -----
-### void killApp(String packagename) (*)
+### void killApp(String packagename)
 Kill the application.    
 **Parameters:**  
 packagename - package name of the application to kill.    
